@@ -3,6 +3,8 @@ clab-*/
 .clab*/
 *.clab.yaml
 *.clab.yml.bak
+*.clab.yml.annotations.json
+*.clab.yaml.annotations.json
 
 # Binaries & build artifacts
 bin/
